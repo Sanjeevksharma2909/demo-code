@@ -1,5 +1,6 @@
 a=10
 b=20
 c=30
-sum=a+b+c
+d=40
+sum=a+b+c+d
 print ("sum of above is " sum)
